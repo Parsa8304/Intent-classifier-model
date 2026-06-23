@@ -18,7 +18,7 @@ apt update -y
 apt install -y git python3 python3-venv python3-pip nginx
 
 # --- Git clone (download the app) ---
-git clone https://github.com/iam-veeramalla/Intent-classifier-model.git .
+git clone https://github.com/Parsa8304/Intent-classifier-model.git .
 
 # --- Python virtual environment + train the model ---
 python3 -m venv venv

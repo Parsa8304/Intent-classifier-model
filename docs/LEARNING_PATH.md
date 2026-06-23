@@ -15,7 +15,7 @@ Don't just read — **type the commands and break things on purpose.** That's ho
 ## Stage 0 — Setup
 
 ```bash
-git clone https://github.com/iam-veeramalla/Intent-classifier-model.git
+git clone https://github.com/Parsa8304/Intent-classifier-model.git
 cd Intent-classifier-model
 python3 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate

@@ -114,7 +114,7 @@ Intent-classifier-model/
 
 ```bash
 # 1. Clone
-git clone https://github.com/iam-veeramalla/Intent-classifier-model.git
+git clone https://github.com/Parsa8304/Intent-classifier-model.git
 cd Intent-classifier-model
 
 # 2. Create a virtualenv and install dependencies
